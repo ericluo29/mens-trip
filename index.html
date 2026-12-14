@@ -1,1 +1,54 @@
-<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>歷年男人行</title><style>body{font-family:-apple-system,'PingFang TC',sans-serif;background:#111;color:#eee;margin:0}header{padding:48px 20px;text-align:center;background:linear-gradient(160deg,#1a2a4a,#111)}h1{margin:0 0 8px}.sub{color:#f0c040}.intro{max-width:760px;margin:24px auto;padding:0 20px;line-height:1.8;color:#ccc}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;padding:20px;max-width:1200px;margin:auto}figure{margin:0;background:#1c1c1c;border-radius:12px;overflow:hidden}img{width:100%;height:240px;object-fit:cover;display:block;cursor:pointer}figcaption{padding:10px 14px;color:#ddd;font-size:14px}a{color:#f0c040;text-decoration:none}.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;padding:20px;max-width:1100px;margin:auto}.card{background:#1c1c1c;border-radius:14px;padding:22px}.card h2{margin:0 0 6px}</style></head><body><header><h1>歷年男人行</h1><div class="sub">挑戰之後，慶祝人生</div></header><div class="cards"><div class="card"><h2><a href="2021/">2021・機車環島</a></h2><div class="sub">2021-11-04 – 11-08</div><p>五天機車環島，伯朗大道、蘇花公路、清水斷崖。</p></div><div class="card"><h2><a href="2022/">2022・台東行</a></h2><div class="sub">2022-11-26 – 11-29</div><p>台東海岸、三仙台、長濱梯田。</p></div><div class="card"><h2><a href="2023/">2023・泰國行</a></h2><div class="sub">2023-10-25 – 10-29</div><p>芭達雅、Ko Sak、美功鐵道市場。</p></div><div class="card"><h2><a href="2024/">2024・富士山登頂</a></h2><div class="sub">2024-08-28 – 09-01</div><p>雨霧中登頂富士山。</p></div><div class="card"><h2><a href="2025/">2025・法國梅多克馬拉松</a></h2><div class="sub">2025-09-03 – 09-12</div><p>波爾多酒莊馬拉松。</p></div><div class="card"><h2>2026・地中海大旅行</h2><div class="sub">2026-10-01 – 10-14</div><p>巴塞隆納、佛羅倫斯、威尼斯。</p></div></div></body></html>
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>歷年男人行</title><style>
+:root{--bg:#0f141b;--card:#1a222d;--ink:#eef2f6;--mut:#a9b6c4;--gold:#f0c040;--amber:#e08a2e;--line:#2b3745}
+*{box-sizing:border-box}body{font-family:-apple-system,'PingFang TC','Microsoft JhengHei',sans-serif;background:var(--bg);color:var(--ink);margin:0;line-height:1.75}
+a{color:var(--gold);text-decoration:none}
+.hero{padding:72px 20px 52px;text-align:center;background:linear-gradient(160deg,#1d3352,#0f141b 70%)}
+.hero .kicker{letter-spacing:.35em;color:var(--gold);font-size:13px}
+.hero h1{font-family:Georgia,'Songti TC',serif;font-size:clamp(32px,6vw,54px);margin:10px 0 6px}
+.hero .sub{color:var(--mut)} .hero p{max-width:720px;margin:18px auto 0;color:#cfd9e4}
+.filter-nav{position:sticky;top:0;z-index:20;background:rgba(15,20,27,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.filter-inner{display:flex;gap:8px;overflow-x:auto;padding:12px 16px;max-width:1120px;margin:auto}
+.filter-btn{flex:0 0 auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:7px 16px;cursor:pointer;font-size:14px}
+.filter-btn.active{background:var(--gold);color:#1a1405;border-color:var(--gold);font-weight:700}
+.wrap{max-width:1120px;margin:auto;padding:28px 18px 10px}
+.dossier{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-bottom:26px}
+.dossier-item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.dossier-item b{color:var(--gold);display:block;font-size:13px;letter-spacing:.12em}
+.day-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;margin:0 0 26px}
+.day-badges{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.badge{background:#243145;color:#cfe0f2;border-radius:999px;padding:3px 12px;font-size:13px}
+.badge.gold{background:var(--gold);color:#1a1405;font-weight:700}
+.day-title{font-family:Georgia,'Songti TC',serif;font-size:27px;margin:4px 0 8px}
+.day-card p{color:#d5dee8}
+.callout{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0}
+@media(max-width:640px){.callout{grid-template-columns:1fr}}
+.callout-box{border-left:4px solid var(--amber);background:#141c26;border-radius:10px;padding:14px 18px}
+.callout-box.celebrate{border-color:var(--gold)}
+.callout-box b{color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:16px}
+figure{margin:0;background:#111922;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+figure img{width:100%;height:230px;object-fit:cover;display:block;cursor:zoom-in;transition:transform .25s}
+figure img:hover{transform:scale(1.03)}
+figcaption{padding:10px 14px;font-size:14px;color:#d5dee8}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card h2{font-family:Georgia,'Songti TC',serif;margin:6px 0}
+.card p{color:#d5dee8}
+.pager{display:flex;justify-content:space-between;max-width:1120px;margin:auto;padding:10px 18px 44px}
+#lightbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:50;align-items:center;justify-content:center;flex-direction:column}
+#lightbox img{max-width:94vw;max-height:86vh;border-radius:8px}
+#lightbox .cap{color:#eee;margin-top:12px}
+footer{text-align:center;color:var(--mut);padding:26px 16px 40px;font-size:14px}
+</style></head><body>
+<header class="hero"><div class="kicker">MEN'S TRIP</div><h1>歷年男人行</h1><div class="sub">2021 – 2026・挑戰之後，慶祝人生</div><p>六年了。從機車環島到富士山、從台東海岸到波爾多酒莊——男人行每年給自己一個挑戰，再用一場慶祝把回憶釘牢。這裡收錄每一年的故事。</p></header>
+<nav class="filter-nav"><div class="filter-inner"><button class="filter-btn active" onclick="filterCh(this,'all')">全部年份</button><button class="filter-btn" onclick="filterCh(this,'taiwan')">台灣</button><button class="filter-btn" onclick="filterCh(this,'abroad')">海外</button></div></nav>
+<main class="wrap"><div class="dossier"><div class="dossier-item"><b>傳統</b>只限男人，不帶家人</div><div class="dossier-item"><b>形式</b>心靈或體力挑戰</div><div class="dossier-item"><b>慣例</b>挑戰之後安排慶祝</div><div class="dossier-item"><b>年資</b>2021 年至今</div></div><div class="cards"><div class="card" data-ch="taiwan"><span class="badge gold">2021</span> <span class="badge">台灣</span><h2><a href="2021/">2021・機車環島</a></h2><p>第一屆。五天騎遍台灣，台南慶祝、台東夜市、宜蘭一人一房，中正紀念堂收官。</p><a href="2021/">進入這一年的故事 →</a></div><div class="card" data-ch="taiwan"><span class="badge gold">2022</span> <span class="badge">台灣</span><h2><a href="2022/">2022・台東行</a></h2><p>第二屆。台東海岸、三仙台、長濱梯田，慢步調的東海岸。</p><a href="2022/">進入這一年的故事 →</a></div><div class="card" data-ch="abroad"><span class="badge gold">2023</span> <span class="badge">海外</span><h2><a href="2023/">2023・泰國行</a></h2><p>第三屆。芭達雅、Ko Sak、真理聖殿、泰拳與射擊。</p><a href="2023/">進入這一年的故事 →</a></div><div class="card" data-ch="abroad"><span class="badge gold">2024</span> <span class="badge">海外</span><h2><a href="2024/">2024・富士山登頂</a></h2><p>第四屆。雨霧中登頂富士山，8 月 30 日站上山頂。</p><a href="2024/">進入這一年的故事 →</a></div><div class="card" data-ch="abroad"><span class="badge gold">2025</span> <span class="badge">海外</span><h2><a href="2025/">2025・法國梅多克馬拉松</a></h2><p>第五屆。跑進波爾多酒莊的馬拉松，9 月 6 日比賽。</p><a href="2025/">進入這一年的故事 →</a></div><div class="card" data-ch="abroad"><span class="badge gold">2026</span> <span class="badge">海外</span><h2>2026・地中海大旅行</h2><p>第六屆。巴塞隆納、佛羅倫斯、威尼斯，2026-10-01 – 10-14。</p></div></div></main>
+<div id="lightbox" onclick="closeLB()"><img alt=""><div class="cap"></div></div>
+<footer>男人行回顧・只限男人，挑戰之後，慶祝人生</footer><script>
+function filterCh(btn,key){document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');
+document.querySelectorAll('[data-ch]').forEach(el=>{el.style.display=(key==='all'||el.dataset.ch===key)?'':'none'});}
+function openLB(src,cap){const lb=document.getElementById('lightbox');lb.querySelector('img').src=src;lb.querySelector('.cap').textContent=cap;lb.style.display='flex';}
+function closeLB(){document.getElementById('lightbox').style.display='none';}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLB();});
+</script></body></html>
